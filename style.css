@@ -1,0 +1,14 @@
+body {
+  background-color: lightskyblue;
+}
+h1 {
+  color: deeppink;
+  font-size: 45px;
+  text-align: center;
+}
+p {
+  color: purple;
+  text-align: center;
+  font-size: 22px;
+  background-color: lightyellow;
+}
